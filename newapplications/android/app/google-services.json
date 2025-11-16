@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069146929035",
+    "project_id": "navtac-project",
+    "storage_bucket": "navtac-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069146929035:android:a89bddaa8138f41fe4a18e",
+        "android_client_info": {
+          "package_name": "com.example.newapplications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD5T_trEeF-NO50kpdwB3ExJ4RWWy5fW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
